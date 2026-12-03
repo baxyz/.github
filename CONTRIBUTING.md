@@ -4,7 +4,7 @@ Thanks for your interest! This document covers shared guidelines for all baxyz r
 
 ## Workspace setup
 
-See [`baxyz/.dev`](https://github.com/baxyz/.dev) for the multi-root workspace and the unified DevContainer.
+See [`baxyz/kyber`](https://github.com/baxyz/kyber) for the multi-root workspace and the unified DevContainer.
 
 ## Pull Requests
 
@@ -24,7 +24,7 @@ See [`baxyz/.dev`](https://github.com/baxyz/.dev) for the multi-root workspace a
 - Description ≤72 chars, lowercase, imperative mood, no trailing period
 - Always include exactly ONE emoji
 
-Type → emoji table: see [`baxyz/.dev/AGENTS.md`](https://github.com/baxyz/.dev/blob/main/AGENTS.md).
+Type → emoji table: see [`baxyz/kyber/AGENTS.md`](https://github.com/baxyz/kyber/blob/main/AGENTS.md).
 
 ## Reporting bugs / suggesting features
 
